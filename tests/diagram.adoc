@@ -1,0 +1,19 @@
+= System Architecture Document
+
+== Authentication Flow
+
+Below is a sequence diagram rendered via PlantUML:
+
+[plantuml,auth-sequence,svg]
+----
+@startuml
+actor User
+participant "Web App" as App
+database "Auth DB" as DB
+
+User -> App: Submit credentials
+App -> DB: Validate user
+DB --> App: Return token
+App --> User: Login successful
+@enduml
+----
