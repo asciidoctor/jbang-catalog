@@ -2,12 +2,22 @@
 java = "temurin-21"
 jbang = "latest"
 
-[tasks.update-dependencies]
+[tasks.update-dependencies-jj]
 run = """
-rm -f -r asciidoctorj
-jbang export maven asciidoctorj.java
-cd asciidoctorj
+rm -f -r asciidoctorjj
+jbang export maven asciidoctorjj.java
+cd asciidoctorjj
 ./mvnw versions:display-dependency-updates
 cd ..
-rm -f -r asciidoctorj
+rm -f -r asciidoctorjj
+"""
+
+[tasks.update-dependencies-jr]
+run = """
+rm -f -r asciidoctorjr
+jbang export maven asciidoctorjr.java
+cd asciidoctorjr
+./mvnw versions:display-dependency-updates
+cd ..
+rm -f -r asciidoctorjr
 """
