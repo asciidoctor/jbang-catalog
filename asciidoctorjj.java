@@ -3,10 +3,11 @@
 //REPOS central,centralSnapshots=https://central.sonatype.com/repository/maven-snapshots/
 
 // The same list of JARs that appear in the asciidoctorj shell script
-//DEPS org.asciidoctor:asciidoctorj-java:4.0.0-SNAPSHOT
+// Use LATEST during development and once released use the RELEASE version tag
+//DEPS org.asciidoctor:asciidoctorj-java:LATEST
 
-// DEPS org.asciidoctor:asciidoctorj-java-api:4.0.0-SNAPSHOT
-//DEPS org.asciidoctor:asciidoctorj-java-cli:4.0.0-SNAPSHOT
+//DEPS org.asciidoctor:asciidoctorj-api:RELEASE
+//DEPS org.asciidoctor:asciidoctorj-java-cli:LATEST
 //DEPS org.asciidoctor:asciidoctorj-epub3:2.2.0
 //DEPS org.asciidoctor:asciidoctorj-diagram:3.2.1
 //DEPS org.asciidoctor:asciidoctorj-diagram-batik:1.19
