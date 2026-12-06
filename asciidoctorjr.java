@@ -27,7 +27,7 @@
 import java.io.IOException;
 import org.asciidoctor.cli.jruby.AsciidoctorInvoker;
 
-public class asciidoctorj {
+public class asciidoctorjr {
     public static void main(String[] args) throws IOException {
         AsciidoctorInvoker.main(args);
     }
