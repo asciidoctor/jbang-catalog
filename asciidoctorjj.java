@@ -2,7 +2,6 @@
 
 //REPOS central,centralSnapshots=https://central.sonatype.com/repository/maven-snapshots/
 
-// The same list of JARs that appear in the asciidoctorj shell script
 //DEPS org.asciidoctor:asciidoctorj-java:LATEST
 //DEPS org.asciidoctor:asciidoctorj-java-cli:LATEST
 //DEPS org.asciidoctor:asciidoctorj-api:LATEST
