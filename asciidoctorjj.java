@@ -6,13 +6,11 @@
 //DEPS org.asciidoctor:asciidoctorj-java-cli:LATEST
 //DEPS org.asciidoctor:asciidoctorj-api:LATEST
 
-//JAVA 21+
+//JAVA 25+
 
 import java.io.IOException;
 import org.asciidoctor.cli.Invoker;
 
-public class asciidoctorjj {
-    public static void main(String[] args) throws IOException {
-        Invoker.main(args);
-    }
+void main(String[] args) throws IOException {
+    Invoker.main(args);
 }
