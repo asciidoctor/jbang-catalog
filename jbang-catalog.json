@@ -1,14 +1,15 @@
 {
   "aliases": {
     "asciidoctorj": {
-      "script-ref": "asciidoctorj-jruby"
+      "script-ref": "asciidoctorjr.java",
+      "description": "Run AsciidoctorJ (JRuby) 3.0"
     },
     "asciidoctorj-java": {
       "script-ref": "asciidoctorjj.java",
       "description": "Run AsciidoctorJ (Java) 4.0.0-SNAPSHOT"
     },
     "asciidoctorj-jruby": {
-      "script-ref": "asciidoctorjr.java",
+      "script-ref": "aasciidoctorjr.java",
       "description": "Run AsciidoctorJ (JRuby) 3.0"
     }
   }
