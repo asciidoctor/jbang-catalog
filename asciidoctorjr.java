@@ -1,17 +1,17 @@
 ///usr/bin/env jbang "$0" "$@" ; exit $?
 
 // The same list of JARs that appear in the asciidoctorj shell script
-//DEPS org.asciidoctor:asciidoctorj:3.0.1
-//DEPS org.asciidoctor:asciidoctorj-api:3.0.1
-//DEPS org.asciidoctor:asciidoctorj-cli:3.0.1
-//DEPS org.asciidoctor:asciidoctorj-epub3:2.2.0
-//DEPS org.asciidoctor:asciidoctorj-diagram:3.2.1
-//DEPS org.asciidoctor:asciidoctorj-diagram-batik:1.19
-//DEPS org.asciidoctor:asciidoctorj-diagram-ditaamini:1.0.3
-//DEPS org.asciidoctor:asciidoctorj-diagram-plantuml:1.2026.2
-//DEPS org.asciidoctor:asciidoctorj-diagram-jsyntrax:1.38.2
-//DEPS org.asciidoctor:asciidoctorj-pdf:2.3.28
-//DEPS org.asciidoctor:asciidoctorj-revealjs:6.0.1
+//DEPS org.asciidoctor:asciidoctorj:RELEASE
+//DEPS org.asciidoctor:asciidoctorj-api:RELEASE
+//DEPS org.asciidoctor:asciidoctorj-cli:RELEASE
+//DEPS org.asciidoctor:asciidoctorj-epub3:RELEASE
+//DEPS org.asciidoctor:asciidoctorj-diagram:RELEASE
+//DEPS org.asciidoctor:asciidoctorj-diagram-batik:RELEASE
+//DEPS org.asciidoctor:asciidoctorj-diagram-ditaamini:RELEASE
+//DEPS org.asciidoctor:asciidoctorj-diagram-plantuml:RELEASE
+//DEPS org.asciidoctor:asciidoctorj-diagram-jsyntrax:RELEASE
+//DEPS org.asciidoctor:asciidoctorj-pdf:RELEASE
+//DEPS org.asciidoctor:asciidoctorj-revealjs:RELEASE
 
 // Exclude these JARs, JBang will load them automatically
 // --DEPS com.beust:jcommander:2.0
