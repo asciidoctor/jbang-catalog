@@ -2,9 +2,9 @@
 
 //REPOS central,centralSnapshots=https://central.sonatype.com/repository/maven-snapshots/
 
-//DEPS org.asciidoctor:asciidoctorj-java:LATEST
-//DEPS org.asciidoctor:asciidoctorj-java-cli:LATEST
-//DEPS org.asciidoctor:asciidoctorj-api:LATEST
+//DEPS org.asciidoctor:asciidoctorj-java:${jbang.app.version}
+//DEPS org.asciidoctor:asciidoctorj-java-cli:${jbang.app.version}
+//DEPS org.asciidoctor:asciidoctorj-api:${jbang.app.version}
 
 //JAVA 25+
 
