@@ -2,15 +2,24 @@
   "aliases": {
     "asciidoctorj": {
       "script-ref": "asciidoctorjr.java",
-      "description": "Run AsciidoctorJ (JRuby) 3.0"
+      "description": "Run AsciidoctorJ (JRuby) 3.0",
+      "properties": {
+        "jbang.app.version": "3.0.1"
+      }
     },
     "asciidoctorj-java": {
       "script-ref": "asciidoctorjj.java",
-      "description": "Run AsciidoctorJ (Java) 4.0.0-SNAPSHOT"
+      "description": "Run AsciidoctorJ (Java) 4.0.0-SNAPSHOT",
+      "properties": {
+        "jbang.app.version": "LATEST"
+      }
     },
     "asciidoctorj-jruby": {
-      "script-ref": "aasciidoctorjr.java",
-      "description": "Run AsciidoctorJ (JRuby) 3.0"
+      "script-ref": "asciidoctorjr.java",
+      "description": "Run AsciidoctorJ (JRuby) 3.0",
+      "properties": {
+        "jbang.app.version": "3.0.1"
+      }
     }
   }
 }
