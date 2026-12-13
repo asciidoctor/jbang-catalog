@@ -3,6 +3,7 @@ java = "temurin-21"
 jbang = "latest"
 
 [tasks.update-dependencies-jj]
+env = { JAVA_TOOL_OPTIONS = "-Djbang.app.version=LATEST" }
 run = """
 rm -f -r asciidoctorjj
 jbang export maven asciidoctorjj.java
@@ -13,6 +14,7 @@ rm -f -r asciidoctorjj
 """
 
 [tasks.update-dependencies-jr]
+env = { JAVA_TOOL_OPTIONS = "-Djbang.app.version=3.0.1" }
 run = """
 rm -f -r asciidoctorjr
 jbang export maven asciidoctorjr.java
