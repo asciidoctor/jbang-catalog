@@ -1,7 +1,5 @@
 ///usr/bin/env jbang "$0" "$@" ; exit $?
 
-//REPOS central,centralSnapshots=https://central.sonatype.com/repository/maven-snapshots/
-
 // The same list of JARs that appear in the asciidoctorj shell script
 //DEPS org.asciidoctor:asciidoctorj:${jbang.app.version}
 //DEPS org.asciidoctor:asciidoctorj-api:${jbang.app.version}
